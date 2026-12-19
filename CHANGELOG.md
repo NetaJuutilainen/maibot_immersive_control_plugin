@@ -1,5 +1,9 @@
 # 更新日志
 
+## v1.2.4（2026-12-19）
+
+- **文档**：README 图片 CDN 由 `cdn.jsdmirror.com` 迁移至 `cdn.jsdelivr.net`（含亮/暗色头图与 QQ 群二维码），修复 GitHub / 插件市场 / WebUI 场景下的图片加载异常；`SUPPORTED_CONFIG_VERSION` 与 manifest 同步至 `1.2.4`（无功能逻辑变更）。
+
 ## v1.2.3（2026-11-27）
 
 - **新增：无斜杠加减档与六档直达关键词命令（支持 Unicode Emoji）。**
